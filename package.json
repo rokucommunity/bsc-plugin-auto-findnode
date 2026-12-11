@@ -1,6 +1,6 @@
 {
   "name": "bsc-plugin-auto-findnode",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "A BrighterScript plugin that auto-injects `m.top.findNode()` calls in your component `init()` functions",
   "main": "dist/index.js",
   "scripts": {
@@ -53,7 +53,7 @@
     "@typescript-eslint/eslint-plugin": "^5.30.7",
     "@typescript-eslint/parser": "^5.30.7",
     "audit-ci": "^7.1.0",
-    "brighterscript": "^0.73.3",
+    "brighterscript": "^0.73.9",
     "chai": "^4.2.0",
     "eslint": "^8.20.0",
     "eslint-plugin-import": "^2.29.1",
