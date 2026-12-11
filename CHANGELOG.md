@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [0.1.9](https://github.com/rokucommunity/bsc-plugin-auto-findnode/compare/0.1.8...v0.1.9) - 2026-12-11
+### Changed
+ - Security enhancements ([#46](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/46), [#51](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/51), [#54](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/54), [#57](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/57), [#63](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/63), [#69](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/69))
+ - upgrade to [brighterscript@0.73.9](https://github.com/rokucommunity/brighterscript/blob/v0.73.9/CHANGELOG.md#0739---2026-12-11). Notable changes since 0.73.3:
+     - Security enhancements ([#1804](https://github.com/rokucommunity/brighterscript/pull/1804), [#1805](https://github.com/rokucommunity/brighterscript/pull/1805), [#1854](https://github.com/rokucommunity/brighterscript/pull/1854), [#1873](https://github.com/rokucommunity/brighterscript/pull/1873), [#1875](https://github.com/rokucommunity/brighterscript/pull/1875), [#1882](https://github.com/rokucommunity/brighterscript/pull/1882), [#1951](https://github.com/rokucommunity/brighterscript/pull/1951), [#1955](https://github.com/rokucommunity/brighterscript/pull/1955), [#1974](https://github.com/rokucommunity/brighterscript/pull/1974), [#2014](https://github.com/rokucommunity/brighterscript/pull/2014))
+
+
+
 ## [0.1.8](https://github.com/rokucommunity/bsc-plugin-auto-findnode/compare/0.1.7...v0.1.8) - 2026-09-09
 ### Changed
  - Security enhancements ([#44](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/44))
