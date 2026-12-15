@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [0.1.10](https://github.com/rokucommunity/bsc-plugin-auto-findnode/compare/0.1.9...v0.1.10) - 2026-12-15
+### Changed
+ - upgrade to [brighterscript@0.73.10](https://github.com/rokucommunity/brighterscript/blob/v0.73.10/CHANGELOG.md#07310---2026-12-15)
+
+
+
 ## [0.1.9](https://github.com/rokucommunity/bsc-plugin-auto-findnode/compare/0.1.8...v0.1.9) - 2026-12-11
 ### Changed
  - Security enhancements ([#46](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/46), [#51](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/51), [#54](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/54), [#57](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/57), [#63](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/63), [#69](https://github.com/rokucommunity/bsc-plugin-auto-findnode/pull/69))
