@@ -1,6 +1,5 @@
-import type { FunctionStatement, BrsFile, Program, BscFile, Location, Scope, XmlFile, BeforeBuildProgramEvent } from 'brighterscript';
+import type { FunctionStatement, BrsFile, Program, BscFile, Location, Scope, XmlFile, BeforeBuildProgramEvent, SGNode } from 'brighterscript';
 import { isBrsFile, Parser, isXmlScope, DiagnosticSeverity, createVisitor, WalkMode, isDottedGetExpression, isVariableExpression, isLiteralString, util, isFunctionStatement, ParseMode, Editor } from 'brighterscript';
-import type { SGNode } from 'brighterscript';
 
 export function findChildrenWithIDs(children: Array<SGNode>): Map<string, Location> {
     let foundIDs = new Map<string, Location>();
