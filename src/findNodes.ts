@@ -1,6 +1,6 @@
 import type { FunctionStatement, BrsFile, Program, BscFile, Location, Scope, XmlFile, BeforeBuildProgramEvent } from 'brighterscript';
-import { isBrsFile, Parser, isXmlScope, DiagnosticSeverity, createVisitor, WalkMode, isDottedGetExpression, isVariableExpression, isLiteralString, util, createSGAttribute, isFunctionStatement, ParseMode, Editor, createSGToken, createSGScript } from 'brighterscript';
-import { SGScript, type SGNode } from 'brighterscript/dist/parser/SGTypes';
+import { isBrsFile, Parser, isXmlScope, DiagnosticSeverity, createVisitor, WalkMode, isDottedGetExpression, isVariableExpression, isLiteralString, util, isFunctionStatement, ParseMode, Editor } from 'brighterscript';
+import type { SGNode } from 'brighterscript';
 
 export function findChildrenWithIDs(children: Array<SGNode>): Map<string, Location> {
     let foundIDs = new Map<string, Location>();
@@ -79,8 +79,8 @@ export function findNodeWithIDInjection(event: BeforeBuildProgramEvent, createdF
                 event.files.push(brsFileWithInit);
 
                 //import this file into the current xml file
-                ensureEditor(xmlFile).arrayPush(xmlFile.parser.ast.componentElement!.elements, createSGScript({
-                    uri: util.sanitizePkgPath(brsFileWithInit.pkgPath)
+                ensureEditor(xmlFile).arrayPush(xmlFile.parser.ast.componentElement!.elements, event.program.factory.ast.sgXml.createSGScript({
+                    attributes: { uri: util.sanitizePkgPath(brsFileWithInit.pkgPath) }
                 }));
             }
         }
